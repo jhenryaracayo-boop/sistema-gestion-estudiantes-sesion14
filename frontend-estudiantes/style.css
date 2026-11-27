@@ -1,0 +1,12 @@
+/* Estilos propios que complementan Bootstrap. */
+body { background: #f1f5fa; color: #20344c; font-family: system-ui, sans-serif; }
+header.bg-primary { background: linear-gradient(120deg,#123a65,#2675b8) !important; box-shadow: 0 4px 16px #183d6522; }
+header p { opacity: .85; margin-top: .4rem; }
+main.container { max-width: 1120px; padding-bottom: 2rem; }
+.card { border: 1px solid #dce6f0; border-radius: 14px; box-shadow: 0 4px 16px #183d650c; }
+.card-body { padding: 1.5rem; }
+.card-title { font-weight: 700; margin-bottom: 1.2rem; }
+.form-label { font-weight: 600; }
+.form-control { min-height: 42px; }
+thead th { white-space: nowrap; background: #e8f1fa !important; color: #183d65 !important; }
+.btn { border-radius: 8px; }

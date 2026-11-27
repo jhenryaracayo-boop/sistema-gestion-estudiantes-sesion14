@@ -1,0 +1,6 @@
+SEMANA 14 — EMPIEZA AQUÍ
+1. Abre guia/01_Preparacion.md y sigue los archivos numerados hasta 07.
+2. Conserva tu Semana 13 original. Esta copia se basa en el ZIP corregido anterior y recupera el campo carrera.
+3. Abre la carpeta raíz en VS Code; importa backend/pom.xml en Eclipse si prefieres ejecutar Java allí.
+4. No ejecutes todos los comandos juntos. Haz capturas reales después de cada actividad.
+5. GitHub y cloud requieren tu cuenta y autorización del docente. No se han publicado ni creado servicios desde aquí.

@@ -1,0 +1,21 @@
+# Editor y sistema
+.vscode/
+.settings/
+.project
+.classpath
+.DS_Store
+Thumbs.db
+# Compilación y temporales
+target/
+*.class
+*.log
+node_modules/
+tmp/
+temp/
+# Secretos y datos reales
+.env
+.env.*
+application-local.properties
+*.dump
+*.bak
+evidencias/capturas/
