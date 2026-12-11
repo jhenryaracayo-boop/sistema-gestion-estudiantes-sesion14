@@ -14,6 +14,10 @@ Ejecuta base_datos.sql en Workbench. En PowerShell, dentro de backend, configura
 ## Endpoints
 GET y POST /api/estudiantes; GET, PUT y DELETE /api/estudiantes/{id}.
 ## Autor
-Completar con nombre o identificador académico.
+jhenry wiliam
 ## Seguridad
 No publicar secretos ni datos reales. La API de práctica no tiene autenticación: usar exclusivamente datos ficticios y retirar el servicio público al terminar.
+## Despliegue
+- Backend (Render): https://sistema-gestion-estudiantes-sesion14.onrender.com/api/estudiantes
+- Frontend (Render): URL_DE_TU_STATIC_SITE
+- Base de datos: TiDB Cloud
